@@ -265,11 +265,9 @@ $$('[data-download]').forEach(link => {
     link.setAttribute('href', DOWNLOAD_URL)
     link.removeAttribute('target')
     link.removeAttribute('rel')
-    const isFile = /\.(exe|msi|zip|dmg|appimage)(\?.*)?$/i.test(DOWNLOAD_URL)
-    if (isFile && /^https?:/i.test(DOWNLOAD_URL)) {
-      link.setAttribute('target', '_blank')
-      link.setAttribute('rel', 'noopener')
-    }
+    // Keep the download in the current tab — GitHub serves the file with
+    // Content-Disposition: attachment, so the browser downloads it without
+    // leaving the site or opening a blank tab.
   }
   link.addEventListener('click', e => {
     if (downloadReady) return
