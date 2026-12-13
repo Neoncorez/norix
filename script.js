@@ -8,7 +8,7 @@
    Example: const DOWNLOAD_URL = 'https://example.com/Norix-Launcher-Setup.exe'
    All "Download" buttons on the page will use it automatically.
    --------------------------------------------------------------- */
-const DOWNLOAD_URL = 'link-to-your-installer-or-release-here'
+const DOWNLOAD_URL = 'https://github.com/Neoncorez/Nitrox/releases/latest/download/NorixLauncher.exe'
 
 const $ = (sel, root = document) => root.querySelector(sel)
 const $$ = (sel, root = document) => Array.from(root.querySelectorAll(sel))
