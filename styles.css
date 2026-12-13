@@ -94,7 +94,7 @@ main, header, footer { position: relative; z-index: 2; }
 .btn-primary {
   background: var(--btn-bg);
   color: var(--btn-fg);
-  box-shadow: 0 10px 26px var(--glow-soft);
+  box-shadow: none;
 }
 .btn-primary::after {
   content: "";
@@ -107,7 +107,7 @@ main, header, footer { position: relative; z-index: 2; }
   transform: skewX(-18deg);
   transition: left 0.55s ease;
 }
-.btn-primary:hover { transform: translateY(-2px); box-shadow: 0 18px 40px var(--glow); }
+.btn-primary:hover { transform: translateY(-2px); box-shadow: none; }
 .btn-primary:hover::after { left: 130%; }
 .btn-primary:active { transform: translateY(0) scale(0.99); }
 .btn-ghost {
