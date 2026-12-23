@@ -1,0 +1,59 @@
+# Norix Launcher
+
+Norix Launcher is a free, premium Minecraft: Java Edition launcher for Windows, built for players who want everything in one place. It combines isolated instances, one-click mods, smart performance tuning, account and skin management, and a clean monochrome interface.
+
+Official site: https://norix.shit.team/
+Download: https://github.com/Neoncorez/Nitrox/releases/latest/download/NorixLauncher.exe
+Version: 1.0.0 stable
+License / price: Free to download and use
+Operating system: Windows
+
+## Features
+
+Isolated instances: Every world, mod set and config lives in its own folder. Create, clone, export and import instances without breaking another setup. On first run an existing .minecraft folder becomes the Default instance, and any instance can be imported or exported as a ZIP.
+
+Quick Mods: Browse mods, resource packs and shaders from Modrinth without leaving the launcher. One click installs straight into the active instance.
+
+Smart performance: Automatic RAM sizing picks a safe amount of memory for the PC. Managed Java runtimes from Java 8 through Java 25 are downloaded and matched automatically. A one-click Game Boost tunes Windows before play and restores changes when the game closes.
+
+Accounts and skins: Sign in with Microsoft device-code flow or add an offline profile for single-player and LAN. Preview, apply and manage skins with a built-in 3D viewer.
+
+Five loaders: Install Vanilla, Fabric, Forge, NeoForge or OptiFine on any current release or snapshot version. Switch loader builds per instance without reinstalling the game.
+
+Live console: Real-time logs, install progress, download speed and a full-screen terminal for diagnosing crashes.
+
+Game Boost for Windows: Power plan, Game Mode and notifications are tuned per session and reverted automatically. Display or Alt-Tab behaviour is never modified.
+
+## Performance details
+
+- Automatic RAM sizing based on hardware
+- Managed Java 8, 17, 21 and 25 runtimes
+- Windows Game Boost with automatic restore
+- Per-instance loader and version selection
+
+## Frequently asked questions
+
+Is Norix Launcher free?
+Yes. The launcher is free to download and use. A legitimate Minecraft: Java Edition account is still needed to play on Microsoft-authenticated servers.
+
+Do I need Java installed?
+No. Norix Launcher downloads and manages the correct Java runtime for every version automatically, from Java 8 through Java 25.
+
+Can I import my existing .minecraft folder?
+Yes. On first run the existing game folder becomes the Default instance, and any instance can be imported or exported as a ZIP at any time.
+
+Which Minecraft versions and loaders are supported?
+All current release and snapshot versions, plus Vanilla, Fabric, Forge, NeoForge and OptiFine. Loader builds are installed per instance.
+
+Does it support offline accounts?
+Yes. Offline profiles work for single-player and LAN. Online servers requiring Microsoft authentication still need a real account.
+
+Will it touch my worlds or settings?
+Worlds stay in instance folders. Game Boost changes revert automatically when the game closes, and display or Alt-Tab behaviour is never modified.
+
+## Community
+
+Instagram: https://www.instagram.com/acralosticz
+YouTube: https://www.youtube.com/@Neoncorez
+WhatsApp: https://www.whatsapp.com/channel/0029VbDCvRV0VycMxVdF2R1l
+Discord: https://discord.com/widget?id=1543638740059164702&theme=dark

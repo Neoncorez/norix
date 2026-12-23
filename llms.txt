@@ -1,0 +1,32 @@
+# Norix Launcher
+
+> Norix Launcher is a free Minecraft: Java Edition launcher for Windows with isolated instances, one-click Modrinth mods, automatic Java runtime management, Microsoft and offline accounts, a 3D skin manager, and a monochrome interface.
+
+Official site: https://norix.shit.team/
+Download: https://github.com/Neoncorez/Nitrox/releases/latest/download/NorixLauncher.exe
+Version: 1.0.0 (stable)
+Platform: Windows
+Price: Free
+
+## Sections
+
+- [Features](https://norix.shit.team/#features): Isolated instances, Quick Mods, smart performance, accounts and skins, five loaders, live console.
+- [Showcase](https://norix.shit.team/#showcase): Ten screenshots of the launcher interface.
+- [Performance](https://norix.shit.team/#performance): Automatic RAM sizing, managed Java 8-25 runtimes, Game Boost for Windows.
+- [FAQ](https://norix.shit.team/#faq): Answers about pricing, Java, importing .minecraft, loaders, offline accounts, and world safety.
+
+## Machine-readable files
+
+- [Full text](https://norix.shit.team/llms-full.txt)
+- [Sitemap](https://norix.shit.team/sitemap.xml)
+- [Open Graph image](https://norix.shit.team/og-image.png)
+
+## Key facts
+
+- Supported loaders: Vanilla, Fabric, Forge, NeoForge, OptiFine.
+- Supported versions: current release and snapshot versions of Minecraft: Java Edition.
+- Java runtimes: Java 8, 17, 21 and 25 are downloaded and matched automatically.
+- Mod sources: Modrinth for mods, resource packs and shaders.
+- Accounts: Microsoft device-code sign-in and offline profiles.
+- Instance management: create, clone, export and import instances as ZIP files.
+- Game Boost: tunes Windows power plan, Game Mode and notifications per session and reverts on exit.

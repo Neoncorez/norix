@@ -1,20 +1,9 @@
-/* ============================================================
-   NORIX LAUNCHER - site interactions
-   ============================================================ */
-
-/* ---------------------------------------------------------------
-   DOWNLOAD LINK
-   Paste your installer / release URL between the quotes below.
-   Example: const DOWNLOAD_URL = 'https://example.com/Norix-Launcher-Setup.exe'
-   All "Download" buttons on the page will use it automatically.
-   --------------------------------------------------------------- */
 const DOWNLOAD_URL = 'https://github.com/Neoncorez/Nitrox/releases/latest/download/NorixLauncher.exe'
 
 const $ = (sel, root = document) => root.querySelector(sel)
 const $$ = (sel, root = document) => Array.from(root.querySelectorAll(sel))
 const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches
 
-/* ------------------------------------------------------------ nav --- */
 const nav = $('#nav')
 const onScroll = () => nav?.classList.toggle('scrolled', window.scrollY > 12)
 onScroll()
@@ -38,7 +27,6 @@ document.addEventListener('click', e => {
   closeMenu()
 })
 
-/* --------------------------------------------------------- reveal --- */
 const revealEls = $$('.reveal')
 if ('IntersectionObserver' in window && !reduceMotion) {
   const io = new IntersectionObserver(entries => {
@@ -54,7 +42,6 @@ if ('IntersectionObserver' in window && !reduceMotion) {
   revealEls.forEach(el => el.classList.add('in'))
 }
 
-/* -------------------------------------------------- hero parallax --- */
 const scene = $('#scene')
 const parallax = $('#parallax')
 if (scene && parallax && !reduceMotion && window.matchMedia('(pointer: fine)').matches) {
@@ -71,7 +58,6 @@ if (scene && parallax && !reduceMotion && window.matchMedia('(pointer: fine)').m
   })
 }
 
-/* ------------------------------------------- feature card spotlight --- */
 if (!reduceMotion) {
   $$('.feature-card').forEach(card => {
     card.addEventListener('mousemove', e => {
@@ -82,7 +68,6 @@ if (!reduceMotion) {
   })
 }
 
-/* --------------------------------------------------------- 3D tilt --- */
 if (!reduceMotion && window.matchMedia('(pointer: fine)').matches) {
   $$('.tilt, [data-tilt]').forEach(el => {
     const strength = el.classList.contains('feature-card') ? 5 : 7
@@ -98,7 +83,6 @@ if (!reduceMotion && window.matchMedia('(pointer: fine)').matches) {
   })
 }
 
-/* -------------------------------------------------------- showcase --- */
 const shots = [
   { shot: 'home', label: 'Home', caption: 'Home — pick an instance, press Play.' },
   { shot: 'instances', label: 'Instances', caption: 'Instances — create a setup from any version.' },
@@ -161,7 +145,6 @@ $('#shotPrev')?.addEventListener('click', () => showShot(currentShot - 1))
 $('#shotNext')?.addEventListener('click', () => showShot(currentShot + 1))
 showShot(0, false)
 
-/* swipe on the showcase image */
 if (shotImage && !reduceMotion) {
   let startX = 0
   let startY = 0
@@ -178,7 +161,6 @@ if (shotImage && !reduceMotion) {
   }, { passive: true })
 }
 
-/* -------------------------------------------------------- lightbox --- */
 const lightbox = $('#lightbox')
 const lbImage = $('#lbImage')
 const lbCaption = $('#lbCaption')
@@ -221,7 +203,6 @@ document.addEventListener('keydown', e => {
   if (e.key === 'ArrowRight') stepLightbox(1)
 })
 
-/* lightbox swipe */
 if (lightbox && lbImage) {
   let startX = 0
   let startY = 0
@@ -236,7 +217,6 @@ if (lightbox && lbImage) {
   }, { passive: true })
 }
 
-/* ------------------------------------------------------------- faq --- */
 $$('.faq-item').forEach(item => {
   item.addEventListener('toggle', () => {
     if (!item.open) return
@@ -246,7 +226,6 @@ $$('.faq-item').forEach(item => {
   })
 })
 
-/* ---------------------------------------------------------- toast --- */
 const toastEl = $('#toast')
 let toastTimer = null
 function toast (message) {
@@ -257,7 +236,6 @@ function toast (message) {
   toastTimer = setTimeout(() => toastEl.classList.remove('show'), 2600)
 }
 
-/* ------------------------------------------------------ download --- */
 const downloadReady = /^(https?:\/\/|\/|\.\/|assets\/)/i.test(DOWNLOAD_URL)
 
 $$('[data-download]').forEach(link => {
@@ -265,9 +243,6 @@ $$('[data-download]').forEach(link => {
     link.setAttribute('href', DOWNLOAD_URL)
     link.removeAttribute('target')
     link.removeAttribute('rel')
-    // Keep the download in the current tab — GitHub serves the file with
-    // Content-Disposition: attachment, so the browser downloads it without
-    // leaving the site or opening a blank tab.
   }
   link.addEventListener('click', e => {
     if (downloadReady) return
@@ -276,7 +251,5 @@ $$('[data-download]').forEach(link => {
   })
 })
 
-/* ------------------------------------------------------------ year --- */
 const yearEl = $('#year')
 if (yearEl) yearEl.textContent = String(new Date().getFullYear())
-

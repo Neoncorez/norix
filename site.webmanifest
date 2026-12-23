@@ -1,0 +1,23 @@
+{
+  "name": "Norix Launcher",
+  "short_name": "Norix",
+  "description": "Free Minecraft Java Edition launcher with isolated instances, one-click Modrinth mods, managed Java runtimes and smart performance tuning.",
+  "start_url": "https://norix.shit.team/",
+  "scope": "https://norix.shit.team/",
+  "display": "standalone",
+  "background_color": "#070708",
+  "theme_color": "#070708",
+  "lang": "en",
+  "icons": [
+    {
+      "src": "assets/logo.png",
+      "sizes": "256x256",
+      "type": "image/png"
+    },
+    {
+      "src": "apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    }
+  ]
+}

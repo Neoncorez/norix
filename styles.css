@@ -1,9 +1,3 @@
-/* ============================================================
-   NORIX LAUNCHER - premium monochrome site
-   Dark only. Matches the launcher's black / white / grey system.
-   ============================================================ */
-
-/* ---------------------------------------------------- variables --- */
 :root {
   --bg: #070708;
   --bg-2: #0b0b0d;
@@ -33,7 +27,6 @@
   color-scheme: dark;
 }
 
-/* --------------------------------------------------------- reset --- */
 *, *::before, *::after { box-sizing: border-box; }
 html { scroll-behavior: smooth; scroll-padding-top: 84px; }
 html { scrollbar-width: none; }
@@ -55,12 +48,10 @@ h1, h2, h3, h4 { margin: 0; line-height: 1.05; letter-spacing: -0.045em; }
 p { margin: 0; }
 ::selection { background: rgba(244, 244, 245, 0.22); color: var(--ink); }
 
-/* scrollbar fully hidden, scrolling still works */
 ::-webkit-scrollbar { width: 0; height: 0; display: none; }
 
 .wrap { width: min(1200px, calc(100% - 48px)); margin-inline: auto; }
 
-/* ---------------------------------------------------- backdrop --- */
 .grain {
   position: fixed;
   inset: 0;
@@ -72,7 +63,6 @@ p { margin: 0; }
 
 main, header, footer { position: relative; z-index: 2; }
 
-/* -------------------------------------------------------- buttons --- */
 .btn {
   --pad: 0 20px;
   display: inline-flex;
@@ -135,7 +125,6 @@ main, header, footer { position: relative; z-index: 2; }
 
 :focus-visible { outline: 2px solid var(--ink); outline-offset: 3px; border-radius: 6px; }
 
-/* ------------------------------------------------------------ nav --- */
 .nav {
   position: fixed;
   inset: 0 0 auto;
@@ -213,7 +202,6 @@ main, header, footer { position: relative; z-index: 2; }
 .mobile-menu a:hover { background: var(--panel); color: var(--ink); }
 @keyframes menuIn { from { opacity: 0; transform: translateY(-8px); } to { opacity: 1; transform: none; } }
 
-/* ----------------------------------------------------------- hero --- */
 .hero {
   position: relative;
   padding: calc(var(--nav-h) + 44px) 0 clamp(48px, 6vw, 76px);
@@ -307,7 +295,6 @@ main, header, footer { position: relative; z-index: 2; }
 .hero-meta strong { font-size: 18px; font-weight: 750; letter-spacing: -0.03em; }
 .hero-meta span { font-size: 10px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted-2); }
 
-/* ------------------------------------------------------- 3D scene --- */
 .hero-scene {
   --scene: 460px;
   position: relative;
@@ -379,7 +366,6 @@ main, header, footer { position: relative; z-index: 2; }
   to { transform: rotateX(-8deg) rotateY(360deg); }
 }
 
-/* loader chips sit in one tidy row beneath the cube */
 .orbit {
   position: absolute;
   left: 12px;
@@ -406,7 +392,6 @@ main, header, footer { position: relative; z-index: 2; }
   white-space: nowrap;
 }
 
-/* ------------------------------------------------------ feature strip --- */
 .strip {
   border-top: 1px solid var(--line);
   border-bottom: 1px solid var(--line);
@@ -424,7 +409,6 @@ main, header, footer { position: relative; z-index: 2; }
 }
 .strip i { width: 4px; height: 4px; border-radius: 50%; background: var(--line-strong); flex: none; }
 
-/* -------------------------------------------------------- section --- */
 .section { padding: var(--sec) 0; position: relative; }
 .section-alt { background: var(--bg-2); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
 
@@ -453,7 +437,6 @@ main, header, footer { position: relative; z-index: 2; }
   color: var(--ink-soft);
 }
 
-/* ------------------------------------------------------- features --- */
 .feature-grid {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
@@ -512,7 +495,6 @@ main, header, footer { position: relative; z-index: 2; }
   order: -1;
 }
 
-/* ------------------------------------------------------- showcase --- */
 .shot-stage { display: flex; flex-direction: column; align-items: center; gap: 12px; }
 .browser-frame {
   width: 100%;
@@ -594,7 +576,6 @@ main, header, footer { position: relative; z-index: 2; }
   flex: none;
 }
 
-/* ---------------------------------------------------- performance --- */
 .perf-grid {
   display: grid;
   grid-template-columns: 1fr 0.92fr;
@@ -653,7 +634,6 @@ main, header, footer { position: relative; z-index: 2; }
 .panel-grid span { font-size: 9.5px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted-2); }
 .panel-grid strong { font-size: 12.5px; font-weight: 650; }
 
-/* ------------------------------------------------------------ faq --- */
 .faq-grid { display: grid; grid-template-columns: 0.8fr 1.2fr; gap: clamp(32px, 5vw, 60px); align-items: start; }
 .faq-head { position: sticky; top: 100px; }
 .faq-head p { margin-top: 16px; font-size: 13px; color: var(--muted); max-width: 300px; }
@@ -683,7 +663,6 @@ main, header, footer { position: relative; z-index: 2; }
 .faq-body p { font-size: 12.5px; line-height: 1.75; color: var(--muted); animation: faqIn 0.3s ease; }
 @keyframes faqIn { from { opacity: 0; transform: translateY(-4px); } to { opacity: 1; transform: none; } }
 
-/* --------------------------------------------------------- footer --- */
 .footer { border-top: 1px solid var(--line); background: var(--bg-2); padding: 46px 0 24px; }
 .footer-grid { display: flex; justify-content: flex-start; padding-bottom: 0; }
 .footer-col { display: flex; flex-direction: column; align-items: flex-start; gap: 13px; }
@@ -723,7 +702,6 @@ main, header, footer { position: relative; z-index: 2; }
 }
 .disclaimer { max-width: 520px; text-align: right; line-height: 1.5; }
 
-/* ------------------------------------------------------- lightbox --- */
 .lightbox {
   position: fixed;
   inset: 0;
@@ -779,7 +757,6 @@ main, header, footer { position: relative; z-index: 2; }
 .lb-nav.next { right: 22px; }
 .lb-caption { position: absolute; bottom: 24px; left: 50%; transform: translateX(-50%); width: max-content; max-width: 90vw; color: rgba(255, 255, 255, 0.62); font-size: 11.5px; text-align: center; }
 
-/* ---------------------------------------------------------- toast --- */
 .toast {
   position: fixed;
   left: 50%;
@@ -801,7 +778,6 @@ main, header, footer { position: relative; z-index: 2; }
 }
 .toast.show { opacity: 1; transform: translate(-50%, 0); }
 
-/* --------------------------------------------------------- reveal --- */
 .reveal { opacity: 0; transform: translateY(22px); transition: opacity 0.7s ease, transform 0.7s cubic-bezier(0.22, 1, 0.36, 1); }
 .reveal.in { opacity: 1; transform: none; }
 .feature-card:nth-child(2) { transition-delay: 0.06s; }
@@ -810,7 +786,6 @@ main, header, footer { position: relative; z-index: 2; }
 .feature-card:nth-child(5) { transition-delay: 0.12s; }
 .feature-card:nth-child(6) { transition-delay: 0.18s; }
 
-/* ------------------------------------------------------ responsive --- */
 @media (max-width: 1080px) {
   .hero-grid { gap: 24px; }
   .hero h1 { font-size: clamp(2.7rem, 4.9vw, 4.1rem); }
@@ -867,7 +842,6 @@ main, header, footer { position: relative; z-index: 2; }
   .lightbox img { max-width: 100vw; max-height: 80vh; border-radius: 0; border: 0; }
 }
 
-/* sharper, larger layout on 4K / very large displays */
 @media (min-width: 1700px) {
   body { font-size: 16px; }
   .wrap, .nav-inner { width: min(1340px, calc(100% - 96px)); }
@@ -879,7 +853,6 @@ main, header, footer { position: relative; z-index: 2; }
   .browser-frame { max-width: 1380px; }
 }
 
-/* wide 4K displays — use more of the screen so the layout doesn't feel empty */
 @media (min-width: 2200px) {
   body { font-size: 17px; }
   .wrap, .nav-inner { width: min(1680px, calc(100% - 140px)); }
